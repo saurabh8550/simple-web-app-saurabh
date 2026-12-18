@@ -1,2 +1,117 @@
-<html>
-<title>saurabh walke saurabh walke saurabhwalke 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My DevOps Project</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .container {
+            background: rgba(255,255,255,0.1);
+            padding: 50px;
+            border-radius: 15px;
+            max-width: 650px;
+            margin: 20px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            color: #00e5ff;
+            margin-bottom: 20px;
+            font-size: 38px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .status {
+            color: #00ff99;
+            font-weight: bold;
+            font-size: 22px;
+            margin: 25px 0;
+        }
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            background: #00e5ff;
+            color: #141e30;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #00ff99;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #cccccc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Welcome to My DevOps Project!</h1>
+
+        <p>
+            This website is deployed using an automated
+            CI/CD pipeline.
+        </p>
+
+        <div class="status">
+            Application Status: RUNNING
+        </div>
+
+        <p>Tools Used:</p>
+
+        <p>
+            GitHub | Jenkins | Docker | Nginx | AWS EC2
+        </p>
+
+        <button onclick="showMessage()">
+            Click Here
+        </button>
+
+        <footer>
+            <p>Created by Saurabh</p>
+            <p>Automated Deployment using Jenkins CI/CD</p>
+        </footer>
+
+    </div>
+
+    <script>
+        function showMessage() {
+            alert("Congratulations! Your Docker application is running successfully!");
+        }
+    </script>
+
+</body>
+</html>
